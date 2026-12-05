@@ -1,0 +1,10 @@
+# Entorno virtual
+entvirt/
+venv/
+.venv/
+# Python
+__pycache__/
+*.pyc
+# Editor / sistema
+.vscode/
+Thumbs.db
